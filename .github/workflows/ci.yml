@@ -1,0 +1,19 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python tests/test_static_app.py
+      - run: node --check site/app.js
+      - run: python -m unittest discover -s backend/tests -v
+        env:
+          PYTHONPATH: backend
+      - run: python -m compileall -q backend/app
