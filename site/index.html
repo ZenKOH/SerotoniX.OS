@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#16251f" />
+  <meta name="description" content="SerotoniX OS — research operations for remotely supervised facial-FES studies." />
+  <title>SerotoniX™ OS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <button class="mobile-close" id="closeMenu" aria-label="Close navigation">×</button>
+      <div class="brand"><div class="brand-mark">Sx</div><div><strong>SerotoniX<span>™</span></strong><small>Research OS</small></div></div>
+      <div class="research-badge"><span class="icon">✓</span><span>Investigational use only</span></div>
+      <nav id="navigation" aria-label="Primary navigation"></nav>
+      <div class="sidebar-foot"><div class="environment"><span></span>Simulation environment</div><small>v0.1.0 · Synthetic data</small></div>
+    </aside>
+    <main>
+      <header class="topbar">
+        <button class="menu-button" id="openMenu" aria-label="Open navigation">☰</button>
+        <div class="title-block"><span class="eyebrow">SEROTONIX / SX-P01</span><h1 id="pageTitle">Overview</h1></div>
+        <div class="topbar-actions"><span class="site-chip">Global research demo</span><div class="avatar">ZK</div></div>
+      </header>
+      <div class="page" id="app" tabindex="-1"></div>
+    </main>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
